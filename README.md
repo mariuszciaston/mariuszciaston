@@ -230,7 +230,7 @@
       <br /><strong style="font-size: 14px;">Figma</strong>
     </td> -->
 
-  <td align="center" height="108" width="108">
+  <!-- <td align="center" height="108" width="108">
       <img
         src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg"
         width="32px"
@@ -238,7 +238,7 @@
         alt="Ubuntu"
       />
       <br /><strong style="font-size: 14px;">Ubuntu</strong>
-    </td>
+    </td> -->
 
   <td align="center" height="108" width="108">
       <img
@@ -260,14 +260,35 @@
       <br /><strong style="font-size: 14px;">Postman</strong>
     </td>
 
+
   <td align="center" height="108" width="108">
       <img
-        src="https://upload.wikimedia.org/wikipedia/commons/e/ef/ChatGPT-Logo.svg"
+        src="logo/github-copilot.svg"
         width="32px"
         height="32px"
-        alt="ChatGPT"
+        alt="Copilot"
       />
-      <br /><strong style="font-size: 14px;">ChatGPT</strong>
+      <br /><strong style="font-size: 14px;">Copilot</strong>
+    </td>
+    
+  <td align="center" height="108" width="108">
+      <img
+        src="logo/Microsoft.VisualStudio.Services.Icons.Default"
+        width="32px"
+        height="32px"
+        alt="Amazon Q"
+      />
+      <br /><strong style="font-size: 14px;">Amazon Q</strong>
+    </td>
+
+  <td align="center" height="108" width="108">
+      <img
+        src="logo/OpenAI_Codex-logo-brandlogos-25a8d1.svg"
+        width="32px"
+        height="32px"
+        alt="Codex"
+      />
+      <br /><strong style="font-size: 14px;">Codex</strong>
     </td>
 
   <td align="center" height="108" width="108">
@@ -282,23 +303,14 @@
 
   <td align="center" height="108" width="108">
       <img
-        src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Google_Gemini_icon_2025.svg"
+        src="logo/Google_Antigravity_icon.webp"
         width="32px"
         height="32px"
-        alt="Gemini"
+        alt="Antigravity"
       />
-      <br /><strong style="font-size: 14px;">Gemini</strong>
+      <br /><strong style="font-size: 14px;">Antigravity</strong>
     </td>
 
-  <td align="center" height="108" width="108">
-      <img
-        src="https://upload.wikimedia.org/wikipedia/en/a/aa/Microsoft_Copilot_Icon.svg"
-        width="32px"
-        height="32px"
-        alt="Copilot"
-      />
-      <br /><strong style="font-size: 14px;">Copilot</strong>
-    </td>
 
   <!-- <td align="center" height="108" width="108">
       <img
