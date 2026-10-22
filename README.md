@@ -52,15 +52,6 @@
       />
       <br /><strong style="font-size: 14px;">SASS</strong>
     </td> -->
-        <td align="center" height="108" width="108">
-      <img
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
-        width="32px"
-        height="32px"
-        alt="Git"
-      />
-      <br /><strong style="font-size: 14px; ">Git</strong>
-    </td>
     <td align="center" height="108" width="108">
       <img
         src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg"
@@ -97,6 +88,16 @@
         alt="Vite"
       />
       <br /><strong style="font-size: 14px;">Vite</strong>
+    </td>
+
+  <td align="center" height="108" width="108">
+      <img
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg"
+        width="32px"
+        height="32px"
+        alt="Webpack"
+      />
+      <br /><strong style="font-size: 14px;">Webpack</strong>
     </td>
 
   </tr>
@@ -194,13 +195,14 @@
 
   <td align="center" height="108" width="108">
       <img
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg"
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
         width="32px"
         height="32px"
-        alt="Webpack"
+        alt="Postman"
       />
-      <br /><strong style="font-size: 14px;">Webpack</strong>
+      <br /><strong style="font-size: 14px;">Postman</strong>
     </td>
+
 
 </tr>
  </tbody>
@@ -210,6 +212,16 @@
  <tbody>
 
 <tr>
+
+  <td align="center" height="108" width="108">
+      <img
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+        width="32px"
+        height="32px"
+        alt="Git"
+      />
+      <br /><strong style="font-size: 14px; ">Git</strong>
+    </td>
 
 <td align="center" height="108" width="108">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
@@ -248,16 +260,6 @@
         alt="VS Code"
       />
       <br /><strong style="font-size: 14px;">VS Code</strong>
-    </td>
-
-  <td align="center" height="108" width="108">
-      <img
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg"
-        width="32px"
-        height="32px"
-        alt="Postman"
-      />
-      <br /><strong style="font-size: 14px;">Postman</strong>
     </td>
 
   <td align="center" height="108" width="108">
@@ -329,6 +331,11 @@
       />
       <br /><strong style="font-size: 14px;">Docker</strong>
     </td> -->
+
+
+
+
+
 
 </tr>
 
