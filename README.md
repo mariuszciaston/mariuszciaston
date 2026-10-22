@@ -260,7 +260,6 @@
       <br /><strong style="font-size: 14px;">Postman</strong>
     </td>
 
-
   <td align="center" height="108" width="108">
       <img
         src="logo/github-copilot.svg"
@@ -293,16 +292,6 @@
 
   <td align="center" height="108" width="108">
       <img
-        src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg"
-        width="32px"
-        height="32px"
-        alt="Claude"
-      />
-      <br /><strong style="font-size: 14px;">Claude</strong>
-    </td>
-
-  <td align="center" height="108" width="108">
-      <img
         src="logo/Google_Antigravity_icon.webp"
         width="32px"
         height="32px"
@@ -311,6 +300,15 @@
       <br /><strong style="font-size: 14px;">Antigravity</strong>
     </td>
 
+  <td align="center" height="108" width="108">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg"
+        width="32px"
+        height="32px"
+        alt="Claude"
+      />
+      <br /><strong style="font-size: 14px;">Claude</strong>
+    </td>
 
   <!-- <td align="center" height="108" width="108">
       <img
