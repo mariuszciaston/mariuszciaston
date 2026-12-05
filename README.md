@@ -309,7 +309,7 @@
         height="32px"
         alt="Claude"
       />
-      <br /><strong style="font-size: 14px;">Claude</strong>
+      <br /><strong style="font-size: 14px;">Claude Code</strong>
     </td>
 
   <!-- <td align="center" height="108" width="108">
