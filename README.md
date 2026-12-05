@@ -150,7 +150,7 @@
         height="32px"
         alt="Prisma"
       />
-      <br /><strong style="font-size: 14px;">Prisma</strong>
+      <br /><strong style="font-size: 14px;">Prisma ORM</strong>
     </td>
 
   <!-- <td align="center" height="108" width="108">
